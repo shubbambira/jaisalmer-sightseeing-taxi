@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shubbambira.github.io/jaisalmer-sightseeing-taxi/sitemap.xml
